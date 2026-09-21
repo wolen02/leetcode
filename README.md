@@ -23,5 +23,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/wolen02/leetcode/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/wolen02/leetcode/tree/master/0680-valid-palindrome-ii) |
+## Array
+|  |
+| ------- |
+| [0605-can-place-flowers](https://github.com/wolen02/leetcode/tree/master/0605-can-place-flowers) |
 <!---LeetCode Topics End-->
