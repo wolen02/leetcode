@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/wolen02/leetcode/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/wolen02/leetcode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/wolen02/leetcode/tree/master/0605-can-place-flowers) |
+| [3483-unique-3-digit-even-numbers](https://github.com/wolen02/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Sorting
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/wolen02/leetcode/tree/master/0169-majority-element) |
+| [3483-unique-3-digit-even-numbers](https://github.com/wolen02/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/wolen02/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/wolen02/leetcode/tree/master/0342-power-of-four) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/wolen02/leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3483-unique-3-digit-even-numbers](https://github.com/wolen02/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Math
 |  |
 | ------- |
@@ -95,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/wolen02/leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Enumeration
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/wolen02/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
